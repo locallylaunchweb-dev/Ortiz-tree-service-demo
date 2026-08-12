@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const f=document.getElementById('estimateForm');if(f)f.addEventListener('submit',e=>{e.preventDefault();document.getElementById('msg').textContent='Demo complete ✓ In a live version, this organized estimate request could be delivered to the business.'})});
